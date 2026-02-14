@@ -1,0 +1,62 @@
+# Dependências
+node_modules/
+__pycache__/
+*.py[cod]
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Variáveis de ambiente e secrets
+.env
+.env.local
+.env.*.local
+*.pem
+secrets/
+
+# IDE e editores
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Logs e temporários
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# Docker
+.docker/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testes e cobertura
+coverage/
+.nyc_output/
+.pytest_cache/
+.coverage
+htmlcov/
+*.lcov
+
+# Build e artefatos
+target/
+out/
+*.jar
+*.war
+
+# Misc
+*.bak
+*.tmp
